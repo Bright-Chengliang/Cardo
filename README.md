@@ -118,4 +118,4 @@ Start-Process powershell -ArgumentList "-NoProfile", "-WindowStyle", "Hidden", "
 ---
 
 ## 📄 License
-MIT License © 2026 Cardo Contributors.
+MIT + NO CLAUDE License (MITNC-1.0) © 2026 Chengliang Liu and Cardo Contributors. See [LICENSE](LICENSE).
